@@ -65,7 +65,7 @@ def run_query(sql,params= None):
     conn = connect()
     cur =  conn.cursor()
 
-    cur.execute(sql)
+    cur.execute(sql, params)
     rows = cur.fetchall()
 
     cur.close()
