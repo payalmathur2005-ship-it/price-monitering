@@ -20,14 +20,12 @@ from report import (
 # ---------------- PAGE CONFIG ----------------
 
 st.set_page_config(
-    page_title="Price Monitoring System",
+    page_title="Payal Price Monitoring System",
     page_icon="🛒",
     layout="wide"
 )
 
-st.title("👋 Welcome, Payal!")
-st.subheader("🛒 Price Monitoring System")
-st.caption("Developed by Payal | Monitor product prices and track price changes.")
+st.title("🛒 Payal Price Monitoring System")
 
 create_tables()
 
@@ -266,8 +264,6 @@ with tab3:
     else:
         st.info("Add products first.")
 
-
-# ---------------- REPORTS TAB ----------------
 
 # ---------------- REPORTS TAB ----------------
 
