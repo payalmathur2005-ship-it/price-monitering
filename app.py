@@ -25,8 +25,9 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🛒 Price Monitoring System")
-st.caption("Monitor product prices and track price changes.")
+st.title("👋 Welcome, Payal!")
+st.subheader("🛒 Price Monitoring System")
+st.caption("Developed by Payal | Monitor product prices and track price changes.")
 
 create_tables()
 
